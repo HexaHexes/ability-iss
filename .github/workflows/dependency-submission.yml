@@ -26,5 +26,5 @@ concurrency:
 
 jobs:
   dependency-submission:
-    uses: HexaHexes/ability-core/.github/workflows/reusable-dependency-submission.yml@neoforge-1.21.1
+    uses: HexaHexes/ability-core/.github/workflows/reusable-dependency-submission.yml@main
     secrets: inherit

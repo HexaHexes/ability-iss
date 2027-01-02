@@ -57,5 +57,5 @@ concurrency:
 
 jobs:
   release:
-    uses: HexaHexes/ability-core/.github/workflows/reusable-release.yml@neoforge-1.21.1
+    uses: HexaHexes/ability-core/.github/workflows/reusable-release.yml@main
     secrets: inherit
